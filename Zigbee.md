@@ -4,9 +4,8 @@ https://www.hackster.io/tech_nickk/getting-started-with-zigbee-on-beetle-esp32-c
 or\
 https://wiki.seeedstudio.com/xiao_esp32c6_zigbee_arduino/
 
-# System Concept
 `
-## 🎯 ภาพรวมระบบ (Smart Irrigation Lab)
+# 🎯 ภาพรวมระบบ (Smart Irrigation Lab)
 
 ระบบ 3 ชั้น:
 
@@ -82,7 +81,7 @@ Zigbee ⇄ MQTT
 
 ---
 
-## 🧠 Concept สำคัญที่ควรเข้าใจ
+# 🧠 Concept สำคัญที่ควรเข้าใจ
 
 ### 🔹 Node ต้องเป็นมาตรฐาน
 
