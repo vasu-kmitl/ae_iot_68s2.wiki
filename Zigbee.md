@@ -10,10 +10,10 @@ https://sonoff.tech/products/sonoff-zigbee-3-0-usb-dongle-plus-zbdongle-p
 ## Tutorial ที่น่าสนใจ:
 * https://wiki.seeedstudio.com/xiao_esp32c6_zigbee_arduino/
 
-`
-# 🎯 ภาพรวมระบบ (Smart Irrigation Lab)
+---
 
-ระบบ 3 ชั้น:
+`
+# ภาพรวมระบบ (Smart Irrigation Lab)
 
 ```
 [ Soil Node ]      [ Valve Node ]
@@ -29,10 +29,9 @@ https://sonoff.tech/products/sonoff-zigbee-3-0-usb-dongle-plus-zbdongle-p
                  |
         Dashboard / Automation
 ```
-
 ---
 
-# 🔵 บทบาทของแต่ละส่วน
+# บทบาทของแต่ละส่วน
 
 ### 1️⃣ Node (ESP32-C6)
 
@@ -44,8 +43,6 @@ https://sonoff.tech/products/sonoff-zigbee-3-0-usb-dongle-plus-zbdongle-p
 มันไม่รู้จัก MQTT
 มันไม่รู้จัก cloud
 มันรู้แค่ Zigbee
-
----
 
 ### 2️⃣ Coordinator (Dongle)
 
@@ -60,8 +57,6 @@ https://sonoff.tech/products/sonoff-zigbee-3-0-usb-dongle-plus-zbdongle-p
 
 มันไม่รู้เรื่อง irrigation logic
 
----
-
 ### 3️⃣ Zigbee2MQTT
 
 ทำหน้าที่เป็น
@@ -71,8 +66,6 @@ https://sonoff.tech/products/sonoff-zigbee-3-0-usb-dongle-plus-zbdongle-p
 Zigbee ⇄ MQTT
 
 มันคือ bridge
-
----
 
 ### 4️⃣ MQTT layer
 
@@ -87,7 +80,7 @@ Zigbee ⇄ MQTT
 
 ---
 
-# 🧠 Concept สำคัญที่ควรเข้าใจ
+# Concept สำคัญที่ควรเข้าใจ
 
 ### 🔹 Node ต้องเป็นมาตรฐาน
 
@@ -99,14 +92,10 @@ Zigbee ⇄ MQTT
 
 Coordinator จะเข้าใจทันที
 
----
-
 ### 🔹 Coordinator ไม่ต้องเขียนโปรแกรม
 
 Dongle ไม่ต้อง flash code
 มันแค่ทำงานร่วมกับ Zigbee2MQTT
-
----
 
 ### 🔹 Application logic ไม่ควรอยู่ใน node
 
@@ -120,8 +109,6 @@ Dongle ไม่ต้อง flash code
 * เปลี่ยน logic ได้ง่าย
 * scale ได้
 * debug ง่าย
-
----
 
 # 🔥 Smart Irrigation Concept ที่ดี
 
