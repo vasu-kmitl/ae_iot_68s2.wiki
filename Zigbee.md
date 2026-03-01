@@ -1,8 +1,14 @@
-Tutorial (Arduino):\
+# Equipment:
+* Firebeetle 2 Board ESP32-C6 Microcontroller\
 https://www.hackster.io/tech_nickk/getting-started-with-zigbee-on-beetle-esp32-c6-mini-5f68b1
-\
-or\
-https://wiki.seeedstudio.com/xiao_esp32c6_zigbee_arduino/
+* SONOFF Zigbee 3.0 USB Dongle Plus | ZBDongle-P\
+https://sonoff.tech/products/sonoff-zigbee-3-0-usb-dongle-plus-zbdongle-p
+
+## Official Espressif's Zigbee Page
+* https://docs.espressif.com/projects/arduino-esp32/en/latest/zigbee/zigbee.html
+
+## Tutorial ที่น่าสนใจ:
+* https://wiki.seeedstudio.com/xiao_esp32c6_zigbee_arduino/
 
 `
 # 🎯 ภาพรวมระบบ (Smart Irrigation Lab)
